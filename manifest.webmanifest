@@ -1,0 +1,41 @@
+{
+  "name": "زوبعة: باتل رويال",
+  "short_name": "زوبعة",
+  "description": "باتل رويال عربي ثلاثي الأبعاد: انزل من الفلوكة، دوّر على سلاح، عمّر، وضلّ آخر واحد واقف. يشتغل أوف لاين.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#07262f",
+  "theme_color": "#07262f",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
