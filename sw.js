@@ -1,6 +1,6 @@
-/* Whole game is one HTML file. Online: always fetch the newest page. Offline: play from the cache. */
-const CACHE = 'zawbaa-v6';
-const CORE = ['./', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable.png'];
+/* The game and battle pass work offline after the first visit. */
+const CACHE = 'zawbaa-v7';
+const CORE = ['./', './manifest.webmanifest', './battle-pass.js', './icon-192.png', './icon-512.png', './icon-maskable.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
