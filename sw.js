@@ -1,5 +1,5 @@
 /* The game and battle pass work offline after the first visit. */
-const CACHE = 'zawbaa-v7';
+const CACHE = 'zawbaa-v8';
 const CORE = ['./', './manifest.webmanifest', './battle-pass.js', './icon-192.png', './icon-512.png', './icon-maskable.png'];
 
 self.addEventListener('install', (e) => {
